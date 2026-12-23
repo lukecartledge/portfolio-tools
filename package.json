@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.122.0",
-    "@clack/prompts": "^1.2.0",
+    "@clack/prompts": "^1.8.1",
     "@hono/node-server": "^2.0.12",
     "chokidar": "^5.0.0",
     "contentful-management": "^12.15.0",
@@ -32,12 +32,12 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/node": "^25.7.0",
-    "eslint": "^10.8.1",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
     "prettier": "^3.5.0",
     "tsx": "^4.19.0",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.67.0",
+    "typescript-eslint": "^8.74.0",
     "vitest": "^4.1.11"
   }
 }
