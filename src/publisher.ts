@@ -382,8 +382,7 @@ async function waitForAssetProcessing(
       label: 'Contentful asset.get (polling)',
     })
     const file = (asset.fields.file as Record<string, unknown>)[CONTENTFUL_LOCALE] as
-      | { url?: string }
-      | undefined
+      { url?: string } | undefined
 
     if (file?.url) return
 
